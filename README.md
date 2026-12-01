@@ -1,0 +1,3 @@
+# LAB Pocket Cartridge
+
+A cartridge format for the LAB Pocket Computer with the shape and dimensions of a full-size SD card.
